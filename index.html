@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mô phỏng dạng sóng | Shcare</title>
+    <link rel="icon" href="./packages/shcare-brand/assets/shcare-favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./packages/shcare-brand/tokens.css">
+    <link rel="stylesheet" href="./demo/styles.css">
+    <script type="module" src="./demo/waveform.mjs"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <img src="./packages/shcare-brand/assets/shcare-horizontal.svg" width="156" height="34" alt="Shcare">
+    </header>
+    <main>
+      <h1>Mô phỏng dạng sóng</h1>
+      <p class="intro">Chọn chế độ để xem tín hiệu tim hoặc phổi giả lập.</p>
+      <section class="panel" aria-label="Tín hiệu giả lập">
+        <div class="toolbar">
+          <fieldset>
+            <legend>Chế độ</legend>
+            <div class="choices">
+              <label><input type="radio" name="mode" value="heart" checked> Tim</label>
+              <label><input type="radio" name="mode" value="lung"> Phổi</label>
+            </div>
+          </fieldset>
+          <button id="toggle" type="button">Tạm dừng</button>
+        </div>
+        <figure>
+          <canvas id="waveform" width="920" height="272" role="img" aria-label="Dạng sóng tim giả lập"></canvas>
+          <figcaption id="caption">Dạng sóng tim giả lập</figcaption>
+        </figure>
+      </section>
+    </main>
+  </body>
+</html>
